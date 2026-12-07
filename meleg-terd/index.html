@@ -107,14 +107,23 @@
   .src{position:absolute;right:12px;bottom:12px;z-index:3;display:flex;gap:6px;font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;line-height:1}
   .src a{color:#eef4fb;text-decoration:none;background:rgba(6,11,19,.78);padding:6px 9px 5px;border-radius:999px}
   .src a:hover{background:var(--aur-green);color:var(--sky-0)}
-  .alts{list-style:none;margin-top:14px;border-top:1px solid var(--line)}
-  .alts li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.93rem;line-height:1.4}
-  .alts li:last-child{border-bottom:0}
-  .alts a{justify-self:start;align-self:start;color:#eef4fb;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(110,240,168,.45)}
-  .alts a:hover{color:var(--aur-green)}
-  .alts span{color:var(--moon-dim)}
-  .alts .warn{color:#f3c26b}
-  @media (max-width:720px){.alts li{grid-template-columns:1fr;gap:2px}}
+  /* option 2: knee warmer chooser */
+  .opt.kw-card{grid-column:1/-1;padding:26px 26px 24px}
+  .kw-head{max-width:620px}
+  .tag.inline{position:static;display:inline-block;margin-bottom:14px}
+  .kw-lead{margin-top:10px;font-size:1rem;line-height:1.5}
+  .kw-note{margin-top:6px;font-size:.88rem;line-height:1.45;color:var(--moon-dim)}
+  .kw-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+  .kw{position:relative;display:flex;flex-direction:column;background:var(--sky-2);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+  .kw:hover{border-color:rgba(110,240,168,.6);transform:translateY(-2px)}
+  .kw-img{display:block;aspect-ratio:1/1;background:#fff;overflow:hidden}
+  .kw-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .kw-badge{position:absolute;top:8px;left:8px;font-family:var(--mono);font-weight:700;font-size:.58rem;letter-spacing:.08em;line-height:1;text-transform:uppercase;padding:6px 8px 5px;border-radius:999px;color:#eef4fb;background:rgba(6,11,19,.86)}
+  .kw-badge.is-best{color:var(--sky-0);background:var(--aur-green)}
+  .kw-badge.is-warn{color:var(--sky-0);background:#f3c26b}
+  .kw-name{display:block;padding:11px 12px 0;font-weight:600;font-size:.9rem;line-height:1.25;color:#eef4fb}
+  .kw-txt{display:block;flex:1;padding:5px 12px 0;font-size:.8rem;line-height:1.4;color:var(--moon-dim)}
+  .kw-src{display:block;padding:9px 12px 11px;font-family:var(--mono);font-size:.6rem;letter-spacing:.04em;color:var(--aur-green)}
   .opt h3{font-family:var(--disp);font-weight:400;font-size:clamp(1.02rem,4.3vw,1.22rem);letter-spacing:.02em;line-height:1.25;color:#eef4fb}
   .model{margin-top:6px;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--moon-dim)}
   .opt dl{margin-top:16px;border-top:1px solid var(--line)}
@@ -166,6 +175,11 @@
     .opt.wide .shot,.opt.feat .shot{flex:none;aspect-ratio:5/4;min-height:0}
     .opt.wide .body,.opt.feat .body{align-self:auto;padding:18px 18px 20px}
     .opt .body{padding:18px 18px 20px}
+    .opt.kw-card{padding:18px 0 18px 18px}
+    .kw-head{padding-right:18px}
+    .kw-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:0 18px 4px 0;scrollbar-width:none}
+    .kw-grid::-webkit-scrollbar{display:none}
+    .kw{flex:0 0 152px;scroll-snap-align:start}
     .pick{padding:4px 16px}
     .pick li{grid-template-columns:1fr;gap:6px}
     .pick .if{font-size:.93rem;color:var(--moon-dim)}
@@ -219,27 +233,48 @@
       </div>
     </article>
 
-    <article class="opt wide">
-      <div class="shot">
-        <a class="hit" href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener" aria-label="Castelli Nano Flex 3G térdmelegítő"></a>
-        <span class="tag"><i>2</i>Érzékeny térdre</span>
-        <img src="/images/meleg-terd/terdmelegito-castelli.jpg" alt="Fekete, a térdhez formázott Castelli Nano Flex 3G térdmelegítő" width="840" height="840" loading="lazy">
-        <span class="src"><a href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener">bringaland.hu ↗</a></span>
-      </div>
-      <div class="body">
+    <article class="opt kw-card">
+      <div class="kw-head">
+        <span class="tag inline"><i>2</i>Érzékeny térdre</span>
         <h3>Térdmelegítő az aláöltözet alá</h3>
-        <ul class="alts">
-          <li><a href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener">Castelli Nano Flex 3G</a><span>A legjobb értékelésű: bolyhos, fent és lent szilikon.</span></li>
-          <li><a href="https://www.rapha.cc/eu/en/product/WKW02XXBLK" target="_blank" rel="noopener">Rapha Merino</a><span>Merinó gyapjú, fent szilikon szegély.</span></li>
-          <li><a href="https://www.bauerfeind-sports.com/detail/0198ebc1d9d872f7a2684278a337278e" target="_blank" rel="noopener">Bauerfeind Outdoor Compression</a><span>Merinó, szilikon az egész anyagban. Szoros: a térd alatti körfogat szerint kell méretezni.</span></li>
-          <li><a href="https://www.gripgrab.com/products/pacr-thermal-knee-warmers" target="_blank" rel="noopener">GripGrab PACR Thermal</a><span>Bolyhos, szilikon szegély.</span></li>
-          <li><a href="https://www.decathlon.hu/p/terdmelegito-huvos-idore/304083/c382m8517197" target="_blank" rel="noopener">Decathlon Van Rysel</a><span>Olcsó, varrás nélküli. <b class="warn">Lecsúszhat</b> egy vásárló szerint.</span></li>
-        </ul>
-        <dl>
-          <div><dt>Mikor</dt><dd>Ha érzékeny a térde: bőrre húzva, a szélálló aláöltözet (1) alá.</dd></div>
-          <div class="plus"><dt>Előny</dt><dd>Plusz meleg réteg pont a térdre; a szelet a ráhúzott aláöltözet fogja meg, és a helyén is tartja.</dd></div>
-          <div><dt>Hátrány</dt><dd>Önmagában nem szélálló: a mostani aláöltözet alá a 6-os való.</dd></div>
-        </dl>
+        <p class="kw-lead">Bőrre húzva, a szélálló aláöltözet (1) alá. A térdmelegítő ad plusz meleget, a szelet a ráhúzott aláöltözet fogja meg, és a helyén is tartja.</p>
+        <p class="kw-note">Önmagában nem szélálló: ha marad a mostani aláöltözet, a 6-os való.</p>
+      </div>
+      <div class="kw-grid">
+        <a class="kw" href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener">
+          <span class="kw-img"><img src="/images/meleg-terd/kw-castelli.jpg" alt="Castelli Nano Flex 3G térdmelegítő" width="600" height="600" loading="lazy"></span>
+          <span class="kw-badge is-best">Legjobb</span>
+          <span class="kw-name">Castelli Nano Flex 3G</span>
+          <span class="kw-txt">A legjobb értékelésű. Bolyhos, fent és lent szilikon.</span>
+          <span class="kw-src">bringaland.hu ↗</span>
+        </a>
+        <a class="kw" href="https://www.rapha.cc/eu/en/product/WKW02XXBLK" target="_blank" rel="noopener">
+          <span class="kw-img"><img src="/images/meleg-terd/kw-rapha.jpg" alt="Rapha merinó térdmelegítő" width="600" height="600" loading="lazy"></span>
+          <span class="kw-badge">Merinó</span>
+          <span class="kw-name">Rapha Merino</span>
+          <span class="kw-txt">Szinte tiszta merinó gyapjú, fent szilikon szegély.</span>
+          <span class="kw-src">rapha.cc ↗</span>
+        </a>
+        <a class="kw" href="https://www.bauerfeind-sports.com/detail/0198ebc1d9d872f7a2684278a337278e" target="_blank" rel="noopener">
+          <span class="kw-img"><img src="/images/meleg-terd/kw-bauerfeind.jpg" alt="Bauerfeind merinó térdszorító a térden" width="600" height="600" loading="lazy"></span>
+          <span class="kw-badge">Merinó</span>
+          <span class="kw-name">Bauerfeind Outdoor</span>
+          <span class="kw-txt">Merinó, szilikon az egész anyagban. Szoros: a térd alatti körfogat szerint kell méretezni.</span>
+          <span class="kw-src">bauerfeind ↗</span>
+        </a>
+        <a class="kw" href="https://www.gripgrab.com/products/pacr-thermal-knee-warmers" target="_blank" rel="noopener">
+          <span class="kw-img"><img src="/images/meleg-terd/kw-gripgrab.jpg" alt="GripGrab PACR Thermal térdmelegítő" width="600" height="600" loading="lazy"></span>
+          <span class="kw-name">GripGrab PACR Thermal</span>
+          <span class="kw-txt">Bolyhos belső, szilikon szegély.</span>
+          <span class="kw-src">gripgrab.com ↗</span>
+        </a>
+        <a class="kw" href="https://www.decathlon.hu/p/terdmelegito-huvos-idore/304083/c382m8517197" target="_blank" rel="noopener">
+          <span class="kw-img"><img src="/images/meleg-terd/kw-decathlon.jpg" alt="Decathlon Van Rysel térdmelegítő" width="600" height="600" loading="lazy"></span>
+          <span class="kw-badge is-warn">Lecsúszhat</span>
+          <span class="kw-name">Decathlon Van Rysel</span>
+          <span class="kw-txt">Olcsó, varrás nélküli. Egy vásárló szerint lecsúszik.</span>
+          <span class="kw-src">decathlon.hu ↗</span>
+        </a>
       </div>
     </article>
 
