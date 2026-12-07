@@ -101,6 +101,12 @@
   .tag i{font-style:normal;color:var(--aur-green);margin-right:7px}
   .best{position:absolute;top:14px;right:14px;z-index:1;font-weight:700;font-size:.68rem;letter-spacing:.1em;line-height:1;text-transform:uppercase;padding:8px 12px 7px;border-radius:999px;color:var(--sky-0);background:var(--aur-green);box-shadow:0 2px 12px rgba(6,11,19,.35)}
   .opt .body{padding:20px 22px 22px}
+  .shot .hit{position:absolute;inset:0;z-index:2}
+  .shot img{transition:transform .35s ease}
+  .shot:hover img{transform:scale(1.03)}
+  .src{position:absolute;right:12px;bottom:12px;z-index:3;display:flex;gap:6px;font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;line-height:1}
+  .src a{color:#eef4fb;text-decoration:none;background:rgba(6,11,19,.78);padding:6px 9px 5px;border-radius:999px}
+  .src a:hover{background:var(--aur-green);color:var(--sky-0)}
   .opt h3{font-family:var(--disp);font-weight:400;font-size:clamp(1.02rem,4.3vw,1.22rem);letter-spacing:.02em;line-height:1.25;color:#eef4fb}
   .model{margin-top:6px;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--moon-dim)}
   .opt dl{margin-top:16px;border-top:1px solid var(--line)}
@@ -187,9 +193,11 @@
 
     <article class="opt feat">
       <div class="shot">
+        <a class="hit" href="https://www.craftsportswear.com/global/active-extreme-x-wind-pants-m" target="_blank" rel="noopener" aria-label="Craft Active Extreme X Wind"></a>
         <span class="tag"><i>1</i>Nadrág alá</span>
         <span class="best">Legjobb választás</span>
         <img src="/images/meleg-terd/craft.jpg" alt="Vékony fekete aláöltözet, a comb és a térd elején sötétszürke szélálló betéttel" width="840" height="840" style="object-position:50% 45%">
+        <span class="src"><a href="https://www.craftsportswear.com/global/active-extreme-x-wind-pants-m" target="_blank" rel="noopener">craftsportswear.com ↗</a></span>
       </div>
       <div class="body">
         <h3>Szélálló aláöltözet</h3>
@@ -204,16 +212,18 @@
     </article>
 
     <article class="opt wide">
-      <div class="shot" style="background:#f2f2f2">
+      <div class="shot">
+        <a class="hit" href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener" aria-label="Castelli Nano Flex 3G térdmelegítő"></a>
         <span class="tag"><i>2</i>Érzékeny térdre</span>
-        <img src="/images/meleg-terd/terdmelegito-merino.jpg" alt="Egy pár fekete, varrás nélküli merinó térdmelegítő" width="840" height="1050" loading="lazy" style="object-fit:cover;padding:0">
+        <img src="/images/meleg-terd/terdmelegito-castelli.jpg" alt="Fekete, a térdhez formázott Castelli Nano Flex 3G térdmelegítő" width="840" height="840" loading="lazy">
+        <span class="src"><a href="https://bringaland.hu/castelli-nano-flex-3g-terdmelegito-59113" target="_blank" rel="noopener">bringaland.hu ↗</a><a href="https://www.gripgrab.com/products/pacr-thermal-knee-warmers" target="_blank" rel="noopener">gripgrab.com ↗</a></span>
       </div>
       <div class="body">
         <h3>Térdmelegítő az aláöltözet alá</h3>
-        <p class="model">Isadore Merino · GripGrab PACR Thermal</p>
+        <p class="model">Castelli Nano Flex 3G · vagy GripGrab PACR Thermal</p>
         <dl>
           <div><dt>Mikor</dt><dd>Ha érzékeny a térde: bőrre húzva, a szélálló aláöltözet (1) alá.</dd></div>
-          <div class="plus"><dt>Előny</dt><dd>Plusz meleg réteg pont a térdre; a ráhúzott aláöltözet fogja meg a szelet és tartja a helyén. Isadore: puha merinó, varrás nélkül. GripGrab: bolyhos belső, gumis szegély.</dd></div>
+          <div class="plus"><dt>Előny</dt><dd>Belül bolyhos, a térdhez formázott; fent és lent szilikon tartja, nem csúszik le. A szelet a ráhúzott aláöltözet fogja meg.</dd></div>
           <div><dt>Hátrány</dt><dd>Önmagában nem szélálló: a mostani aláöltözet alá a 6-os való.</dd></div>
         </dl>
       </div>
@@ -221,8 +231,10 @@
 
     <article class="opt">
       <div class="shot">
+        <a class="hit" href="https://www.amazon.de/dp/B002Z2L6DG" target="_blank" rel="noopener" aria-label="Rainlegs"></a>
         <span class="tag"><i>3</i>Nadrág fölé</span>
         <img src="/images/meleg-terd/rainlegs.jpg" alt="Kerékpáros a combjára és térdére csatolt fekete szél- és esővédővel" width="840" height="840" loading="lazy">
+        <span class="src"><a href="https://www.amazon.de/dp/B002Z2L6DG" target="_blank" rel="noopener">amazon.de ↗</a></span>
       </div>
       <div class="body">
         <h3>Comb- és térdvédő</h3>
@@ -237,8 +249,10 @@
 
     <article class="opt">
       <div class="shot">
+        <a class="hit" href="https://www.decathlon.hu/p/ferfi-sinadrag-szelallo-500-as/349401/c382c382m8826402" target="_blank" rel="noopener" aria-label="Decathlon szélálló sínadrág 500"></a>
         <span class="tag"><i>4</i>Nadrág helyett</span>
         <img src="/images/meleg-terd/sportnadrag.jpg" alt="Testhezálló fekete téli sportnadrág szemből" width="840" height="840" loading="lazy" style="object-position:50% 40%">
+        <span class="src"><a href="https://www.decathlon.hu/p/ferfi-sinadrag-szelallo-500-as/349401/c382c382m8826402" target="_blank" rel="noopener">decathlon.hu ↗</a></span>
       </div>
       <div class="body">
         <h3>Szélálló sportnadrág</h3>
@@ -253,8 +267,10 @@
 
     <article class="opt">
       <div class="shot">
+        <a class="hit" href="https://bringaland.hu/castelli-polare-4-kantaros-hosszunadrag-250016" target="_blank" rel="noopener" aria-label="Castelli Polare 4"></a>
         <span class="tag"><i>5</i>Kerékpáros ruhához</span>
         <img src="/images/meleg-terd/castelli.jpg" alt="Fekete téli kantáros kerékpáros nadrág, elöl szélálló anyaggal" width="840" height="840" loading="lazy" style="object-position:50% 45%">
+        <span class="src"><a href="https://bringaland.hu/castelli-polare-4-kantaros-hosszunadrag-250016" target="_blank" rel="noopener">bringaland.hu ↗</a></span>
       </div>
       <div class="body">
         <h3>Téli kantáros nadrág</h3>
@@ -269,8 +285,10 @@
 
     <article class="opt">
       <div class="shot">
+        <a class="hit" href="https://www.rapha.cc/eu/en/product/PKW02XXDNY" target="_blank" rel="noopener" aria-label="Rapha Pro Team térdmelegítő"></a>
         <span class="tag"><i>6</i>Csak a térdre</span>
         <img src="/images/meleg-terd/terdmelegito-szelallo.jpg" alt="Egy pár fekete térdmelegítő, elöl szélálló anyaggal" width="840" height="840" loading="lazy">
+        <span class="src"><a href="https://www.rapha.cc/eu/en/product/PKW02XXDNY" target="_blank" rel="noopener">rapha.cc ↗</a></span>
       </div>
       <div class="body">
         <h3>Szélálló térdmelegítő</h3>
@@ -305,7 +323,7 @@
 
 <footer>
   <div class="wrap">
-    Fotók: Craft · Isadore · Rainlegs · Decathlon · Castelli · Rapha
+    Fotók: Craft · Castelli · Rainlegs · Decathlon · Rapha
   </div>
 </footer>
 
