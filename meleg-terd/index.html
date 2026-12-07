@@ -11,12 +11,12 @@
 <meta property="og:title" content="Meleg térd télen · öt megoldás">
 <meta property="og:description" content="Fázó térd téli kerékpározáskor: öt megoldás, röviden.">
 <meta property="og:url" content="https://travels.birovince.com/meleg-terd/">
-<meta property="og:image" content="https://travels.birovince.com/images/meleg-terd/og-cover.jpg">
+<meta property="og:image" content="https://travels.birovince.com/images/meleg-terd/og-cover-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Meleg térd télen · öt megoldás">
-<meta name="twitter:image" content="https://travels.birovince.com/images/meleg-terd/og-cover.jpg">
+<meta name="twitter:image" content="https://travels.birovince.com/images/meleg-terd/og-cover-2.jpg">
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,12 +116,21 @@
   .opt.wide .shot::after{display:none}
   .opt.wide .body{flex:1;align-self:center}
 
+  .opt.feat{grid-column:1/-1;flex-direction:row;border-color:rgba(110,240,168,.6);box-shadow:0 0 0 1px rgba(110,240,168,.18),0 14px 44px rgba(110,240,168,.07)}
+  .opt.feat .shot{flex:0 0 calc(50% - 10px);aspect-ratio:auto;min-height:420px}
+  .opt.feat .shot img{position:absolute;inset:0}
+  .opt.feat .body{flex:1;align-self:center;padding:24px 26px}
+  .opt.feat h3{font-size:clamp(1.15rem,4.6vw,1.5rem)}
+  .opt .why dt{color:var(--aur-green)}
+  .opt .why dd{color:#eef4fb;font-weight:500}
+
   /* ---------- WHICH ONE WHEN ---------- */
   .pick{background:var(--sky-1);border:1px solid var(--line);border-radius:14px;padding:4px 22px;margin-bottom:28px;list-style:none}
   .pick li{display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
   .pick li:first-child{border-top:0}
   .pick .if{color:var(--moon)}
   .pick .then{display:flex;align-items:center;gap:10px;font-weight:600;color:#eef4fb}
+  .pick li.top .if{color:var(--aur-green);font-weight:600}
   .num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-family:var(--mono);font-weight:700;font-size:.78rem;line-height:1;color:var(--sky-0);background:var(--aur-green)}
 
   .notes{list-style:none;color:var(--moon-dim);font-size:.97rem}
@@ -139,9 +148,9 @@
     .facts span{margin-top:0}
     .grid{grid-template-columns:1fr;margin-bottom:36px}
     .shot{aspect-ratio:5/4}
-    .opt.wide{flex-direction:column}
-    .opt.wide .shot{flex:none;aspect-ratio:5/4;min-height:0}
-    .opt.wide .body{align-self:auto}
+    .opt.wide,.opt.feat{flex-direction:column}
+    .opt.wide .shot,.opt.feat .shot{flex:none;aspect-ratio:5/4;min-height:0}
+    .opt.wide .body,.opt.feat .body{align-self:auto;padding:18px 18px 20px}
     .opt .body{padding:18px 18px 20px}
     .pick{padding:4px 16px}
     .pick li{grid-template-columns:1fr;gap:6px}
@@ -168,7 +177,7 @@
 
   <ul class="facts">
     <li><b>0 °C körül</b><span>a budapesti téli reggelek</span></li>
-    <li><b>8–15 °C</b><span>erre készül a térdmelegítő, télre kevés</span></li>
+    <li><b>8–15 °C</b><span>erre készül a legtöbb térdmelegítő</span></li>
     <li><b>Elöl szélálló</b><span>a combtól a térd alá: ez számít</span></li>
   </ul>
 
@@ -176,18 +185,19 @@
 
   <div class="grid">
 
-    <article class="opt">
+    <article class="opt feat">
       <div class="shot">
         <span class="tag"><i>1</i>Nadrág alá</span>
-        <span class="best">Legsokoldalúbb</span>
+        <span class="best">Legjobb választás</span>
         <img src="/images/meleg-terd/craft.jpg" alt="Vékony fekete aláöltözet, a comb és a térd elején sötétszürke szélálló betéttel" width="840" height="840" style="object-position:50% 45%">
       </div>
       <div class="body">
         <h3>Szélálló aláöltözet</h3>
         <p class="model">Craft Active Extreme X Wind</p>
         <dl>
-          <div><dt>Mikor</dt><dd>Bármilyen nadrág alá, rövid és hosszú útra is.</dd></div>
-          <div class="plus"><dt>Előny</dt><dd>Vékony; elöl a combtól a térd alá szélálló, hátul szellőzik.</dd></div>
+          <div class="why"><dt>Miért</dt><dd>Ez a jobb aláöltözet: a mostani helyett kell felvenni. A szélálló betét bele van varrva a térd elé, így nem tud lecsúszni.</dd></div>
+          <div><dt>Mikor</dt><dd>Bármilyen nadrág alá; a gyártó −5 °C-ig ajánlja.</dd></div>
+          <div class="plus"><dt>Előny</dt><dd>Vékony, hátul szellőzik; rövid és hosszú útra is jó.</dd></div>
           <div><dt>Hátrány</dt><dd>Egész nap rajta marad, eső ellen nem véd.</dd></div>
         </dl>
       </div>
@@ -241,18 +251,18 @@
       </div>
     </article>
 
-    <article class="opt wide">
+    <article class="opt">
       <div class="shot">
-        <span class="tag"><i>5</i>Enyhébb időre</span>
-        <img src="/images/meleg-terd/terdmelegito.jpg" alt="Egy pár fekete kerékpáros térdmelegítő" width="840" height="840" loading="lazy">
+        <span class="tag"><i>5</i>Csak a térdre</span>
+        <img src="/images/meleg-terd/terdmelegito-szelallo.jpg" alt="Egy pár fekete térdmelegítő, elöl szélálló anyaggal" width="840" height="840" loading="lazy">
       </div>
       <div class="body">
-        <h3>Térdmelegítő</h3>
-        <p class="model">GripGrab PACR Thermal</p>
+        <h3>Szélálló térdmelegítő</h3>
+        <p class="model">Rapha Pro Team</p>
         <dl>
-          <div><dt>Mikor</dt><dd>Kerékpáros rövidnadrághoz, 8–15 °C között: ősszel és tavasszal.</dd></div>
-          <div class="plus"><dt>Előny</dt><dd>Kicsi, könnyű, pont a térdet melegíti.</dd></div>
-          <div><dt>Hátrány</dt><dd>Nem szélálló, fagypont körül önmagában kevés; utcai nadrág alatt könnyen lecsúszik.</dd></div>
+          <div><dt>Mikor</dt><dd>Ha marad a mostani aláöltözet: bőrre húzva, az aláöltözet alá.</dd></div>
+          <div class="plus"><dt>Előny</dt><dd>Elöl szélálló, hátul bolyhos; fent és lent szilikonos szegély tartja.</dd></div>
+          <div><dt>Hátrány</dt><dd>Fagypont alatti hőfokot a gyártó nem ígér; az aláöltözet fölött könnyebben lecsúszik.</dd></div>
         </dl>
       </div>
     </article>
@@ -262,12 +272,12 @@
   <h2 class="sec">Melyik mikor</h2>
 
   <ul class="pick">
+    <li class="top"><span class="if">Ha csak egy lehet</span><span class="then"><span class="num">1</span>Szélálló aláöltözet</span></li>
     <li><span class="if">Utcai nadrág, rövid út</span><span class="then"><span class="num">2</span>Comb- és térdvédő</span></li>
     <li><span class="if">Utcai nadrág, hosszabb út</span><span class="then"><span class="num">1</span>Szélálló aláöltözet</span></li>
     <li><span class="if">Hosszabb út, átöltözéssel</span><span class="then"><span class="num">3</span>Szélálló sportnadrág</span></li>
     <li><span class="if">Kerékpáros ruhában</span><span class="then"><span class="num">4</span>Téli kantáros nadrág</span></li>
-    <li><span class="if">Ősszel és tavasszal, rövidnadrághoz</span><span class="then"><span class="num">5</span>Térdmelegítő</span></li>
-    <li><span class="if">Ha csak egy lehet</span><span class="then"><span class="num">1</span>Szélálló aláöltözet</span></li>
+    <li><span class="if">Ha marad a mostani aláöltözet</span><span class="then"><span class="num">5</span>Szélálló térdmelegítő</span></li>
   </ul>
 
   <ul class="notes">
@@ -278,7 +288,7 @@
 
 <footer>
   <div class="wrap">
-    Fotók: Craft · Rainlegs · Decathlon · Castelli · GripGrab
+    Fotók: Craft · Rainlegs · Decathlon · Castelli · Rapha
   </div>
 </footer>
 
