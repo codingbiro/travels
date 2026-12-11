@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="googlebot" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="theme-color" content="#060b13">
+<title>Ajándékkereső · 23–27 éves nőknek</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ajándékkereső · 23–27 éves nőknek">
+<meta property="og:description" content="Néhány rövid kérdés, a végén hat ajándékötlet.">
+<meta property="og:url" content="https://travels.birovince.com/ajandek/">
+<meta property="og:image" content="https://travels.birovince.com/images/ajandek/og-cover-1.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ajándékkereső · 23–27 éves nőknek">
+<meta name="twitter:image" content="https://travels.birovince.com/images/ajandek/og-cover-1.jpg">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Albert+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky-0:#060b13;
+    --sky-1:#0a1220;
+    --sky-2:#101b2e;
+    --line:#1c2a40;
+    --moon:#c7d4e4;
+    --moon-dim:#8496ac;
+    --aur-green:#6ef0a8;
+    --aur-teal:#43cfc6;
+    --aur-violet:#9b7dff;
+    --max-w:900px;
+    --disp:'Krona One',system-ui,sans-serif;
+    --body:'Albert Sans',system-ui,sans-serif;
+    --mono:'Space Mono',ui-monospace,monospace;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--sky-0);
+    color:var(--moon);
+    font-family:var(--body);
+    font-weight:400;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    -webkit-text-size-adjust:100%;
+  }
+  ::selection{background:var(--aur-green);color:var(--sky-0)}
+  :focus-visible{outline:2px solid var(--aur-green);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--max-w);margin:0 auto;padding:0 22px}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;overflow:hidden;padding:56px 0 30px}
+  .aurora{
+    position:absolute;inset:-40% -20% auto -20%;height:130%;
+    background:
+      radial-gradient(55% 42% at 22% 30%, rgba(110,240,168,.16), transparent 62%),
+      radial-gradient(45% 38% at 58% 18%, rgba(67,207,198,.13), transparent 60%),
+      radial-gradient(50% 45% at 82% 36%, rgba(155,125,255,.12), transparent 65%);
+    filter:blur(14px);
+    animation:drift 26s ease-in-out infinite alternate;
+    pointer-events:none;
+  }
+  .stars{position:absolute;inset:0;pointer-events:none;background-image:
+    radial-gradient(1px 1px at 12% 22%, #cfe3ff 50%, transparent 51%),
+    radial-gradient(1px 1px at 34% 64%, #9fb8d8 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 56% 30%, #e8f2ff 50%, transparent 51%),
+    radial-gradient(1px 1px at 71% 70%, #cfe3ff 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 24%, #9fb8d8 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 45% 12%, #e8f2ff 50%, transparent 51%),
+    radial-gradient(1px 1px at 5% 55%, #cfe3ff 50%, transparent 51%);
+    opacity:.7}
+  @keyframes drift{from{transform:translateX(-3%) skewX(-2deg)}to{transform:translateX(3%) skewX(2deg)}}
+  .hero .wrap{position:relative}
+  .top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:20px}
+  .kicker{font-family:var(--mono);font-size:.75rem;letter-spacing:.28em;color:var(--aur-green);text-transform:uppercase}
+  .lang{display:flex;gap:4px;flex:none}
+  .lang button{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;background:transparent;border:1px solid transparent;border-radius:999px;color:var(--moon-dim);padding:4px 10px;cursor:pointer}
+  .lang button[aria-pressed="true"]{color:#eef4fb;border-color:var(--line);background:var(--sky-1)}
+  h1{font-family:var(--disp);font-weight:400;font-size:clamp(2.1rem,9vw,4.2rem);letter-spacing:.04em;line-height:1.05;color:#eef4fb}
+  .deg{background:linear-gradient(90deg,var(--aur-green),var(--aur-teal) 55%,var(--aur-violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:18px;font-size:1.08rem;line-height:1.55;color:var(--moon);max-width:52ch;text-wrap:pretty}
+
+  /* ---------- QUIZ ---------- */
+  main{padding-bottom:16px}
+  .quiz{background:var(--sky-1);border:1px solid var(--line);border-radius:14px;padding:24px 26px 28px}
+  .q-head{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:30px}
+  .step{font-family:var(--mono);font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--aur-green)}
+  .link{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:transparent;border:0;color:var(--moon-dim);cursor:pointer;padding:6px 0}
+  .link:hover{color:#eef4fb}
+  .bar{height:3px;border-radius:2px;background:var(--line);margin:12px 0 24px;overflow:hidden}
+  .bar i{display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,var(--aur-green),var(--aur-teal) 55%,var(--aur-violet));transition:width .3s ease}
+  h2.q{font-family:var(--disp);font-weight:400;font-size:clamp(1.2rem,4.6vw,1.6rem);letter-spacing:.02em;line-height:1.25;color:#eef4fb;text-wrap:balance}
+  .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+  .opts.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .optb{font:inherit;text-align:left;background:var(--sky-2);border:1px solid var(--line);border-radius:12px;padding:15px 18px;color:#eef4fb;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:66px;transition:border-color .2s,transform .2s}
+  .optb b{font-weight:600;font-size:1.02rem;line-height:1.3}
+  .optb span{font-size:.86rem;line-height:1.35;color:var(--moon-dim)}
+  .optb:hover{border-color:rgba(110,240,168,.6);transform:translateY(-2px)}
+  .optb.any{background:transparent;border-style:dashed}
+
+  /* ---------- RESULTS ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chips span{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px 5px;border-radius:999px;border:1px solid var(--line);color:var(--moon)}
+  .note{margin-top:12px;font-size:.92rem;color:var(--moon-dim)}
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+  .card{position:relative;display:flex;flex-direction:column;background:var(--sky-2);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:rgba(110,240,168,.6)}
+  a.phl{display:block;color:inherit;text-decoration:none}
+  .ph{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;background:#fff;overflow:hidden}
+  .ph img{display:block;width:100%;height:100%;object-fit:contain;padding:12px}
+  .ph.none{background:
+      radial-gradient(70% 60% at 25% 25%, rgba(110,240,168,.20), transparent 65%),
+      radial-gradient(70% 60% at 80% 75%, rgba(155,125,255,.22), transparent 65%),
+      var(--sky-1);
+    font-family:var(--disp);font-size:.95rem;letter-spacing:.04em;line-height:1.3;color:#eef4fb;text-align:center;padding:16px}
+  .badge{position:absolute;top:8px;left:8px;font-family:var(--mono);font-weight:700;font-size:.58rem;letter-spacing:.08em;line-height:1;text-transform:uppercase;padding:6px 8px 5px;border-radius:999px;color:#eef4fb;background:rgba(6,11,19,.86)}
+  .badge.new{top:32px;color:var(--sky-0);background:var(--aur-green)}
+  .name{display:block;flex:1;padding:11px 12px 2px;font-weight:600;font-size:.92rem;line-height:1.3;color:#eef4fb;overflow-wrap:anywhere}
+  .card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px 12px}
+  .go{font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--aur-green);text-decoration:none}
+  .go:hover{text-decoration:underline}
+  .want{font:inherit;font-weight:600;font-size:.8rem;line-height:1;border-radius:999px;padding:8px 13px;border:1px solid var(--aur-green);background:transparent;color:var(--aur-green);cursor:pointer;white-space:nowrap}
+  .want:hover{background:var(--aur-green);color:var(--sky-0)}
+  .own{margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
+  .sel{display:flex;gap:14px;align-items:center;margin-top:18px;padding:12px;background:var(--sky-2);border:1px solid var(--line);border-radius:12px}
+  .sel .ph{flex:0 0 76px;width:76px;border-radius:8px;font-size:.6rem;padding:6px}
+  .sel .ph img{padding:6px}
+  .sel b{display:block;font-weight:600;color:#eef4fb;line-height:1.3;overflow-wrap:anywhere}
+  .wish{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--moon-dim)}
+  .field input,.field textarea,.msg{font:inherit;color:#eef4fb;background:var(--sky-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+  .field textarea,.msg{resize:vertical;min-height:88px}
+  .msg{margin-top:16px;min-height:150px;font-size:.92rem;line-height:1.5}
+  .err{color:#ff9b8a;font-size:.92rem;min-height:1.3em}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{font:inherit;font-weight:600;font-size:.95rem;border-radius:999px;padding:11px 22px;cursor:pointer;border:1px solid var(--line);background:transparent;color:#eef4fb}
+  .btn.main{background:var(--aur-green);border-color:var(--aur-green);color:var(--sky-0)}
+  .btn:hover{border-color:rgba(110,240,168,.6)}
+
+  footer{padding:32px 0 72px;color:var(--moon-dim);font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;line-height:1.7}
+
+  @media (max-width:720px){
+    .wrap{padding:0 16px}
+    .hero{padding:40px 0 24px}
+    .quiz{padding:18px 16px 22px}
+    .opts,.opts.c3{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .opts.stack{grid-template-columns:1fr}
+    .optb{padding:13px 14px;min-height:60px}
+    .optb b{font-size:.97rem}
+    .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .aurora{animation:none}
+    .optb,.card,.bar i{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <p class="kicker" data-t="kicker">Ajándékkereső · 23–27 éves nőknek</p>
+      <div class="lang" role="group" aria-label="Nyelv / Language">
+        <button type="button" data-lang="hu" aria-pressed="true">HU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <h1><span data-t="h1a">AJÁNDÉK</span><br><span class="deg" data-t="h1b">KERESŐ</span></h1>
+    <p class="sub" data-t="sub">Néhány rövid kérdés, a végén hat ötlet. A lista abból készült, amit a 23–27 éves nők a leggyakrabban tesznek a kívánságlistájukra.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="quiz" id="quiz" aria-live="polite"></section>
+  <noscript><p class="note">A kérdőívhez JavaScript kell. / The quiz needs JavaScript.</p></noscript>
+</main>
+
+<footer>
+  <div class="wrap" data-t="footer">Forrás: kívánságlisták, 2025. december – 2026. december · Termékfotók: a boltok és a márkák képei</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var DATA = window.AJANDEK || [];
+  var IMG = 'https://img.gowish.com/gowish-prod-product-intelligence-public/';
+  var IMGQ = '?format=jpg&auto=webp&width=480&height=480&fit=bounds&quality=80';
+  var PER = 6;
+
+  /* question 1 picks an area, question 2 a part of it, question 3 (where the part is big enough) the exact kind of thing */
+  var AREAS = [
+    ['beauty',  [['skin',['Skincare & body']], ['makeup',['Makeup & lashes']], ['hair',['Hair']], ['scent',['Fragrance']]]],
+    ['fashion', [['clothes',['Clothing']], ['shoes',['Shoes']], ['bags',['Bags & accessories']], ['jewel',['Jewellery & watches']]]],
+    ['home',    [['kitchen',['Kitchen & dining']], ['decor',['Home & decor']], ['textile',['Home textiles']], ['furniture',['Furniture']]]],
+    ['fun',     [['tech',['Tech']], ['hobby',['Books, games & hobby','Sport & outdoor']]]],
+    ['any',     []]
+  ];
+  var TYPES = {
+    skin:    ['face','masks','cleanse','lips','body'],
+    makeup:  ['mface','lashes','mlips','setting','tools'],
+    hair:    ['care','styling','htools'],
+    clothes: ['knit','sweat','pants','tops','outer','cozy'],
+    kitchen: ['glasses','plates','mugs','cook','cutlery'],
+    decor:   ['lights','deco','handy'],
+    textile: ['bed','soft'],
+    tech:    ['photo','gadget'],
+    hobby:   ['games','books','lego']
+  };
+  var KINDS = ['safe','fresh','offbeat'];
+
+  var T = {
+    hu: {
+      title:'Ajándékkereső · 23–27 éves nőknek',
+      kicker:'Ajándékkereső · 23–27 éves nőknek', h1a:'AJÁNDÉK', h1b:'KERESŐ',
+      sub:'Néhány rövid kérdés, a végén hat ötlet. A lista abból készült, amit a 23–27 éves nők a leggyakrabban tesznek a kívánságlistájukra.',
+      footer:'Forrás: kívánságlisták, 2025. december – 2026. december · Termékfotók: a boltok és a márkák képei',
+      back:'← Vissza', restart:'Újrakezdem', more:'Másik hat', view:'Megnézem →', isNew:'Új idén ősszel', results:'Találatok',
+      qn:function(n){ return n + '. kérdés'; },
+      q:{area:'Melyik világ áll a legközelebb?', part:'És azon belül?', type:'Pontosabban mi?', kind:'Milyen legyen a tipp?'},
+      area:{beauty:['Szépség','bőrápolás, smink, haj, illat'], fashion:['Divat','ruha, cipő, táska, ékszer'], home:['Otthon','konyha, lakás, textil, bútor'], fun:['Tech és szórakozás','kütyük, játék, könyv'], any:['Bármi jöhet','lepj meg']},
+      part:{skin:'Bőrápolás', makeup:'Smink', hair:'Haj', scent:'Illat', clothes:'Ruha', shoes:'Cipő', bags:'Táska és kiegészítő', jewel:'Ékszer és óra', kitchen:'Konyha és terítés', decor:'Lakásdísz és lámpa', textile:'Ágynemű és törölköző', furniture:'Bútor', tech:'Tech', hobby:'Játék, könyv, hobbi', all:'Mindegy'},
+      type:{face:'Arckrém és szérum', masks:'Maszk és pad', cleanse:'Arctisztító', lips:'Ajakápoló', body:'Test és fürdő',
+            mface:'Pirosító, bronzosító, alapozó', lashes:'Szempilla és szemöldök', mlips:'Ajak', setting:'Primer és fixáló', tools:'Ecset és eszköz',
+            care:'Sampon, maszk, olaj', styling:'Formázó és hővédő', htools:'Hajkefe és hajformázó gép',
+            knit:'Pulóver és kardigán', sweat:'Kapucnis és melegítő', pants:'Nadrág és farmer', tops:'Felső és blúz', outer:'Kabát és dzseki', cozy:'Pizsama, köntös, gyapjú',
+            glasses:'Poharak', plates:'Tányérok és tálak', mugs:'Bögrék és kulacsok', cook:'Főzés és sütés', cutlery:'Evőeszköz és tálalás',
+            lights:'Lámpa és gyertya', deco:'Váza és dísz', handy:'Praktikus holmi',
+            bed:'Ágynemű', soft:'Törölköző és pléd', photo:'Fényképezés', gadget:'Kütyük',
+            games:'Társasjáték', books:'Könyv', lego:'LEGO és plüss', all:'Mindegy'},
+      kind:{safe:['Biztos tipp','amire a legtöbben vágynak'], fresh:['Friss kedvenc','ami idén ősszel futott fel'], offbeat:['Kevésbé kézenfekvő','a lista hátsó feléből']},
+      head:'Hat ötlet',
+      want:'Ezt kérem', own:'Mást szeretnél? Add meg a linkjét →', ownBtn:'Mást szeretnék',
+      wishStep:'Kívánság', wishHead:'Küldd el a kívánságod', ownHead:'Add meg, mit szeretnél',
+      fUrl:'A termék linkje', fName:'A neved', fNote:'Méret, szín, egyéb', fNotePh:'pl. M-es, fekete; 38-as; melyik illat',
+      send:'Elküldöm e-mailben', sendNote:'A gomb megnyitja a leveleződ egy kész levéllel, neked csak el kell küldened.',
+      errName:'Írd be a neved, hogy tudjam, kié a kívánság.', errUrl:'Illeszd be a termék linkjét (https://…).',
+      sentHead:'Már csak el kell küldened', sentText:'Megnyílt a leveleződ egy kész levéllel. Ha nem nyílt meg, másold ki a szöveget, és küldd el máshol.',
+      copy:'Szöveg másolása', copied:'Kimásolva', mailAgain:'Levél megnyitása újra',
+      mSubject:'Ajándékkívánság', mName:'Név', mWish:'Kívánság', mLink:'Link', mNote:'Méret, szín, egyéb', mPath:'Kérdőív', mOwn:'saját link',
+      fallback:'Ebben a témában most nincs találat, ezért a teljes listából válogattunk.',
+      nodata:'Az ötletek listája nem töltődött be. Töltsd újra az oldalt.',
+      cat:{'Skincare & body':'Bőrápolás','Makeup & lashes':'Smink','Hair':'Haj','Fragrance':'Illat','Clothing':'Ruha','Shoes':'Cipő','Bags & accessories':'Táska, kiegészítő','Jewellery & watches':'Ékszer, óra','Kitchen & dining':'Konyha','Home & decor':'Lakás','Home textiles':'Lakástextil','Furniture':'Bútor','Tech':'Tech','Books, games & hobby':'Játék, könyv','Sport & outdoor':'Sport'}
+    },
+    en: {
+      title:'Gift finder · for women aged 23–27',
+      kicker:'Gift finder · for women aged 23–27', h1a:'GIFT', h1b:'FINDER',
+      sub:'A few short questions, six ideas at the end. The list is built from what women aged 23 to 27 most often put on their wishlists.',
+      footer:'Source: wishlists, December 2025 to December 2026 · Product photos: shops and brands',
+      back:'← Back', restart:'Start over', more:'Six more', view:'Have a look →', isNew:'New this autumn', results:'Results',
+      qn:function(n){ return 'Question ' + n; },
+      q:{area:'Which world fits best?', part:'And within that?', type:'What exactly?', kind:'What kind of pick?'},
+      area:{beauty:['Beauty','skincare, makeup, hair, fragrance'], fashion:['Fashion','clothes, shoes, bags, jewellery'], home:['Home','kitchen, decor, textiles, furniture'], fun:['Tech and fun','gadgets, games, books'], any:['Anything goes','surprise me']},
+      part:{skin:'Skincare', makeup:'Makeup', hair:'Hair', scent:'Fragrance', clothes:'Clothes', shoes:'Shoes', bags:'Bags and accessories', jewel:'Jewellery and watches', kitchen:'Kitchen and table', decor:'Decor and lamps', textile:'Bedding and towels', furniture:'Furniture', tech:'Tech', hobby:'Games, books, hobbies', all:'No preference'},
+      type:{face:'Face creams and serums', masks:'Masks and pads', cleanse:'Cleansers', lips:'Lip care', body:'Body and bath',
+            mface:'Blush, bronzer, base', lashes:'Lashes and brows', mlips:'Lips', setting:'Primer and setting', tools:'Brushes and tools',
+            care:'Shampoo, masks, oils', styling:'Styling and heat protection', htools:'Brushes and styling tools',
+            knit:'Sweaters and cardigans', sweat:'Hoodies and sweats', pants:'Trousers and jeans', tops:'Tops and blouses', outer:'Coats and jackets', cozy:'Pyjamas, robes, wool',
+            glasses:'Glasses', plates:'Plates and bowls', mugs:'Mugs and bottles', cook:'Cooking and baking', cutlery:'Cutlery and serving',
+            lights:'Lamps and candles', deco:'Vases and decor', handy:'Practical things',
+            bed:'Bedding', soft:'Towels and blankets', photo:'Cameras and photo', gadget:'Gadgets',
+            games:'Board and card games', books:'Books', lego:'LEGO and plush', all:'No preference'},
+      kind:{safe:['Safe pick','what most of them wish for'], fresh:['Fresh favourite','took off this autumn'], offbeat:['Less obvious','from further down the list']},
+      head:'Six ideas',
+      want:'I want this', own:'Want something else? Paste its link →', ownBtn:'Something else',
+      wishStep:'Your wish', wishHead:'Send your wish', ownHead:'Tell me what you want',
+      fUrl:'Link to the product', fName:'Your name', fNote:'Size, colour, anything else', fNotePh:'e.g. size M, black; EU 38; which scent',
+      send:'Send by email', sendNote:'The button opens your mail app with the message ready. You only need to press send.',
+      errName:'Add your name so I know whose wish this is.', errUrl:'Paste the product link (https://…).',
+      sentHead:'One step left: press send', sentText:'Your mail app should have opened with the message ready. If it did not, copy the text and send it another way.',
+      copy:'Copy the text', copied:'Copied', mailAgain:'Open the email again',
+      mSubject:'Gift wish', mName:'Name', mWish:'Wish', mLink:'Link', mNote:'Size, colour, other', mPath:'Quiz path', mOwn:'own link',
+      fallback:'Nothing in this theme right now, so these come from the whole list.',
+      nodata:'The list of ideas did not load. Reload the page.',
+      cat:{'Skincare & body':'Skincare','Makeup & lashes':'Makeup','Hair':'Hair','Fragrance':'Fragrance','Clothing':'Clothing','Shoes':'Shoes','Bags & accessories':'Bags, accessories','Jewellery & watches':'Jewellery, watches','Kitchen & dining':'Kitchen','Home & decor':'Home','Home textiles':'Home textiles','Furniture':'Furniture','Tech':'Tech','Books, games & hobby':'Games, books','Sport & outdoor':'Sport'}
+    }
+  };
+
+  var lang = 'hu';
+  try{ var saved = localStorage.getItem('ajandek-lang'); if(saved === 'hu' || saved === 'en') lang = saved; }catch(e){}
+  var MAIL = ['hello','birovince.com'].join('@');
+  function fresh(){ return {step:'area', area:null, part:'all', type:'all', kind:null, offset:0, wish:null}; }
+  var st = fresh();
+  var quiz = document.getElementById('quiz');
+
+  function L(){ return T[lang]; }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function safeUrl(u){ return (typeof u === 'string' && /^https:\/\//.test(u)) ? u : ''; }
+  function parts(area){ for(var i=0;i<AREAS.length;i++){ if(AREAS[i][0] === area) return AREAS[i][1]; } return null; }
+  function hasTypes(){ return st.area !== 'any' && st.part !== 'all' && !!TYPES[st.part]; }
+  function cats(){
+    if(st.area === 'any') return null;
+    var out = [];
+    (parts(st.area) || []).forEach(function(p){ if(st.part === 'all' || st.part === p[0]) out = out.concat(p[1]); });
+    return out;
+  }
+  /* which question number the current step is on this path */
+  function qNumber(){
+    if(st.step === 'area') return 1;
+    if(st.step === 'part') return 2;
+    if(st.step === 'type') return 3;
+    return st.area === 'any' ? 2 : (hasTypes() ? 4 : 3);
+  }
+  var BAR = {area:25, part:50, type:75, kind:90};
+
+  function applyStatic(){
+    document.documentElement.lang = lang;
+    document.title = L().title;
+    var els = document.querySelectorAll('[data-t]');
+    for(var i=0;i<els.length;i++){ els[i].textContent = L()[els[i].getAttribute('data-t')]; }
+    var bs = document.querySelectorAll('.lang button');
+    for(var j=0;j<bs.length;j++){ bs[j].setAttribute('aria-pressed', bs[j].getAttribute('data-lang') === lang ? 'true' : 'false'); }
+  }
+
+  function head(label, showBack){
+    return '<div class="q-head"><span class="step">' + esc(label) + '</span>' +
+      (showBack ? '<button type="button" class="link" data-act="back">' + esc(L().back) + '</button>' : '') + '</div>';
+  }
+  function opt(val, title, desc, extra){
+    return '<button type="button" class="optb' + (extra || '') + '" data-val="' + esc(val) + '"><b>' + esc(title) + '</b>' + (desc ? '<span>' + esc(desc) + '</span>' : '') + '</button>';
+  }
+
+  function renderStep(){
+    var t = L(), s = st.step, h = head(t.qn(qNumber()), s !== 'area');
+    h += '<div class="bar"><i style="width:' + BAR[s] + '%"></i></div>';
+    h += '<h2 class="q">' + esc(t.q[s]) + '</h2>';
+    if(s === 'area'){
+      h += '<div class="opts c3">';
+      AREAS.forEach(function(a){ h += opt(a[0], t.area[a[0]][0], t.area[a[0]][1], a[0] === 'any' ? ' any' : ''); });
+      h += '</div>';
+    } else if(s === 'part'){
+      h += '<div class="opts c3">';
+      parts(st.area).forEach(function(p){ h += opt(p[0], t.part[p[0]]); });
+      h += opt('all', t.part.all, '', ' any') + '</div>';
+    } else if(s === 'type'){
+      h += '<div class="opts c3">';
+      TYPES[st.part].forEach(function(k){ h += opt(k, t.type[k]); });
+      h += opt('all', t.type.all, '', ' any') + '</div>';
+    } else {
+      h += '<div class="opts c3 stack">';
+      KINDS.forEach(function(k){ h += opt(k, t.kind[k][0], t.kind[k][1]); });
+      h += '</div>';
+    }
+    h += '<p class="own"><button type="button" class="link" data-act="own">' + esc(t.own) + '</button></p>';
+    quiz.innerHTML = h;
+  }
+
+  function pick(){
+    var c = cats(), note = '';
+    var list = DATA.filter(function(r){ return (!c || c.indexOf(r.g) >= 0) && (st.type === 'all' || r.k === st.type); });
+    if(!list.length){ list = DATA.slice(); note = 'fallback'; }
+    list.sort(st.kind === 'fresh' ? function(a, b){ return (b.h - a.h) || (a.r - b.r); } : function(a, b){ return a.r - b.r; });
+    if(st.kind === 'offbeat'){
+      var k = list.length >= 2 * PER ? Math.floor(list.length / 2) : Math.max(0, list.length - PER);
+      list = list.slice(k).concat(list.slice(0, k));
+    }
+    return {list:list, note:note};
+  }
+
+  function photo(r){
+    var cat = L().cat[r.g] || r.g;
+    var src = r.i ? (r.i.charAt(0) === '/' ? r.i : IMG + encodeURI(r.i) + IMGQ) : '';
+    return r.i ? '<span class="ph"><img src="' + esc(src) + '" alt="" loading="lazy" data-cat="' + esc(cat) + '"></span>'
+               : '<span class="ph none">' + esc(cat) + '</span>';
+  }
+  function card(r){
+    var t = L(), url = safeUrl(r.l), cat = t.cat[r.g] || r.g;
+    var top = photo(r) + '<span class="badge">' + esc(cat) + '</span>' + (r.h >= 90 ? '<span class="badge new">' + esc(t.isNew) + '</span>' : '');
+    return '<div class="card">' + (url ? '<a class="phl" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + top + '</a>' : top) +
+      '<span class="name">' + esc(r.t) + '</span>' +
+      '<div class="card-foot">' + (url ? '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.view) + '</a>' : '<span></span>') +
+      '<button type="button" class="want" data-want="' + r.r + '">' + esc(t.want) + '</button></div></div>';
+  }
+
+  /* ---------- the wish form: pick one of the ideas, or paste a link to something else ---------- */
+  function byId(id){ for(var i=0;i<DATA.length;i++){ if(DATA[i].r === id) return DATA[i]; } return null; }
+  function pathText(){
+    if(!st.kind) return '';
+    var t = L(), out = [t.area[st.area][0]];
+    if(st.area !== 'any' && st.part !== 'all') out.push(t.part[st.part]);
+    if(st.type !== 'all') out.push(t.type[st.type]);
+    out.push(t.kind[st.kind][0]);
+    return out.join(' / ');
+  }
+  function wishMessage(){
+    var t = L(), w = st.wish, p = w.mode === 'pick' ? byId(w.r) : null;
+    var lines = [t.mName + ': ' + w.name,
+                 t.mWish + ': ' + (p ? p.t : t.mOwn),
+                 t.mLink + ': ' + (p ? (p.l || '-') : w.url),
+                 t.mNote + ': ' + (w.note || '-')];
+    if(p && pathText()) lines.push(t.mPath + ': ' + pathText());
+    return {subject: t.mSubject + ': ' + w.name, body: lines.join('\n')};
+  }
+  function mailtoUrl(){
+    var m = wishMessage();
+    return 'mailto:' + MAIL + '?subject=' + encodeURIComponent(m.subject) + '&body=' + encodeURIComponent(m.body);
+  }
+  function field(id, label, control){ return '<div class="field"><label for="' + id + '">' + esc(label) + '</label>' + control + '</div>'; }
+  function renderWish(){
+    var t = L(), w = st.wish, p = w.mode === 'pick' ? byId(w.r) : null;
+    var h = head(t.wishStep, true) + '<div class="bar"><i style="width:100%"></i></div>';
+    if(w.sent){
+      h += '<h2 class="q">' + esc(t.sentHead) + '</h2><p class="note">' + esc(t.sentText) + '</p>';
+      h += '<textarea class="msg" readonly aria-label="' + esc(t.copy) + '">' + esc(wishMessage().body) + '</textarea>';
+      h += '<div class="actions"><button type="button" class="btn main" data-act="copy">' + esc(t.copy) + '</button>' +
+           '<button type="button" class="btn" data-act="mail">' + esc(t.mailAgain) + '</button>' +
+           '<button type="button" class="btn" data-act="restart">' + esc(t.restart) + '</button></div>';
+    } else {
+      h += '<h2 class="q">' + esc(p ? t.wishHead : t.ownHead) + '</h2>';
+      if(p){
+        var url = safeUrl(p.l);
+        h += '<div class="sel">' + photo(p) + '<div><b>' + esc(p.t) + '</b>' + (url ? '<a class="go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.view) + '</a>' : '') + '</div></div>';
+      }
+      h += '<form class="wish" id="wish-form" novalidate>';
+      if(!p) h += field('w-url', t.fUrl, '<input type="url" id="w-url" inputmode="url" autocomplete="off" maxlength="500" placeholder="https://" value="' + esc(w.url) + '">');
+      h += field('w-name', t.fName, '<input type="text" id="w-name" autocomplete="given-name" maxlength="60" value="' + esc(w.name) + '">');
+      h += field('w-note', t.fNote, '<textarea id="w-note" rows="3" maxlength="600" placeholder="' + esc(t.fNotePh) + '">' + esc(w.note) + '</textarea>');
+      h += '<p class="err" id="w-err" role="alert">' + esc(w.err ? t[w.err] : '') + '</p>';
+      h += '<div class="actions"><button type="submit" class="btn main">' + esc(t.send) + '</button></div>';
+      h += '<p class="note">' + esc(t.sendNote) + '</p></form>';
+    }
+    quiz.innerHTML = h;
+  }
+
+  function renderResults(){
+    var t = L(), res = pick(), list = res.list;
+    if(st.offset >= list.length) st.offset = 0;
+    var shown = list.slice(st.offset, st.offset + PER);
+    var h = head(t.results, true) + '<div class="bar"><i style="width:100%"></i></div>';
+    h += '<h2 class="q">' + esc(t.head) + '</h2>';
+    h += '<div class="chips"><span>' + esc(t.area[st.area][0]) + '</span>' +
+         (st.area !== 'any' && st.part !== 'all' ? '<span>' + esc(t.part[st.part]) + '</span>' : '') +
+         (st.type !== 'all' ? '<span>' + esc(t.type[st.type]) + '</span>' : '') +
+         '<span>' + esc(t.kind[st.kind][0]) + '</span></div>';
+    if(!DATA.length) h += '<p class="note">' + esc(t.nodata) + '</p>';
+    else if(res.note) h += '<p class="note">' + esc(t[res.note]) + '</p>';
+    h += '<div class="cards">' + shown.map(card).join('') + '</div>';
+    h += '<div class="actions">' + (list.length > PER ? '<button type="button" class="btn main" data-act="more">' + esc(t.more) + '</button>' : '') +
+         '<button type="button" class="btn" data-act="own">' + esc(t.ownBtn) + '</button>' +
+         '<button type="button" class="btn" data-act="restart">' + esc(t.restart) + '</button></div>';
+    quiz.innerHTML = h;
+  }
+
+  function render(){ if(st.wish) renderWish(); else if(st.step === 'results') renderResults(); else renderStep(); }
+  function setHash(){
+    try{
+      if(st.step === 'results') history.replaceState(null, '', '#' + [st.area, st.part, st.type, st.kind].join('-'));
+      else history.replaceState(null, '', location.pathname + location.search);
+    }catch(e){}
+  }
+  function readHash(){
+    var m = /^#([a-z]+)-([a-z]+)-([a-z]+)-(safe|fresh|offbeat)$/.exec(location.hash);
+    if(!m) return false;
+    var ps = parts(m[1]); if(ps === null) return false;
+    if(!(m[2] === 'all' || ps.some(function(p){ return p[0] === m[2]; }))) return false;
+    if(!(m[3] === 'all' || (TYPES[m[2]] || []).indexOf(m[3]) >= 0)) return false;
+    st = {step:'results', area:m[1], part:m[2], type:m[3], kind:m[4], offset:0};
+    return true;
+  }
+
+  quiz.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    var act = b.getAttribute('data-act');
+    if(b.type === 'submit') return;                                  /* the form's own submit handler takes it */
+    if(b.hasAttribute('data-want')){ st.wish = {mode:'pick', r:Number(b.getAttribute('data-want')), name:'', note:'', url:'', sent:false, err:''}; }
+    else if(act === 'own'){ st.wish = {mode:'own', r:null, name:'', note:'', url:'', sent:false, err:''}; }
+    else if(act === 'copy'){
+      var done = function(){ b.textContent = L().copied; };
+      try{ navigator.clipboard.writeText(wishMessage().body).then(done, function(){}); }catch(err){}
+      return;
+    }
+    else if(act === 'mail'){ location.href = mailtoUrl(); return; }
+    else if(act === 'back' && st.wish){ if(st.wish.sent) st.wish.sent = false; else st.wish = null; }
+    else if(act === 'back'){
+      if(st.step === 'results') st.step = 'kind';
+      else if(st.step === 'kind') st.step = st.area === 'any' ? 'area' : (hasTypes() ? 'type' : 'part');
+      else if(st.step === 'type') st.step = 'part';
+      else st.step = 'area';
+      st.offset = 0;
+    }
+    else if(act === 'restart'){ st = fresh(); }
+    else if(act === 'more'){ st.offset += PER; }
+    else if(b.hasAttribute('data-val')){
+      var v = b.getAttribute('data-val');
+      if(st.step === 'area'){ st.area = v; st.part = 'all'; st.type = 'all'; st.step = v === 'any' ? 'kind' : 'part'; }
+      else if(st.step === 'part'){ st.part = v; st.type = 'all'; st.step = hasTypes() ? 'type' : 'kind'; }
+      else if(st.step === 'type'){ st.type = v; st.step = 'kind'; }
+      else { st.kind = v; st.step = 'results'; }
+      st.offset = 0;
+    } else return;
+    setHash(); render();
+    if(act !== 'more'){ var f = quiz.querySelector('#w-url, #w-name, .optb, .want, .btn'); if(f && f.focus) f.focus({preventScroll:true}); }
+    var top = quiz.getBoundingClientRect().top;
+    if(top < 0) window.scrollTo({top: window.pageYOffset + top - 12});
+  });
+  /* keep what she typed when the language changes, and send the wish */
+  quiz.addEventListener('input', function(e){
+    if(!st.wish) return;
+    if(e.target.id === 'w-name') st.wish.name = e.target.value;
+    else if(e.target.id === 'w-note') st.wish.note = e.target.value;
+    else if(e.target.id === 'w-url') st.wish.url = e.target.value;
+  });
+  quiz.addEventListener('submit', function(e){
+    e.preventDefault();
+    var w = st.wish; if(!w) return;
+    w.name = w.name.trim(); w.note = w.note.trim(); w.url = w.url.trim();
+    w.err = (w.mode === 'own' && !/^https?:\/\/\S+\.\S+/i.test(w.url)) ? 'errUrl' : (!w.name ? 'errName' : '');
+    if(w.err){ render(); var bad = quiz.querySelector(w.err === 'errUrl' ? '#w-url' : '#w-name'); if(bad) bad.focus(); return; }
+    w.sent = true; render();
+    location.href = mailtoUrl();
+  });
+  /* a photo that fails to load becomes the plain category tile */
+  quiz.addEventListener('error', function(e){
+    var img = e.target; if(!img || img.tagName !== 'IMG') return;
+    var ph = img.parentNode; ph.className = 'ph none'; ph.textContent = img.getAttribute('data-cat') || '';
+  }, true);
+  document.querySelector('.lang').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-lang]'); if(!b) return;
+    lang = b.getAttribute('data-lang');
+    try{ localStorage.setItem('ajandek-lang', lang); }catch(err){}
+    applyStatic(); render();
+  });
+
+  readHash();
+  applyStatic();
+  render();
+})();
+</script>
+
+<script>
+(function(){
+  try{
+    if(/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:') return;
+    var data = JSON.stringify({ref: document.referrer, screen: screen.width + 'x' + screen.height});
+    var u = 'https://travels-logger.birovince.workers.dev/log?p=' + encodeURIComponent(location.pathname);
+    if(!(navigator.sendBeacon && navigator.sendBeacon(u, new Blob([data], {type:'text/plain'})))){
+      fetch(u, {method:'POST', body: data, keepalive: true}).catch(function(){});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
